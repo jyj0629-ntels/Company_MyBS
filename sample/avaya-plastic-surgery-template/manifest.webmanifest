@@ -1,0 +1,9 @@
+{
+    "name": "AVAYA Plastic Surgery Consulting",
+    "short_name": "AVAYA",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#fffaf4",
+    "theme_color": "#c9a24b",
+    "icons": []
+}

@@ -210,4 +210,44 @@ body {
   .section-header { display: block }
   .header-actions { justify-content: space-between }
   .brand-text { display: none }
+
+  /* Header: keep logo + language + CTA on one tidy row */
+  .site-header { gap: 12px; padding: 10px 4vw }
+  .brand-logo { width: 40px; height: 40px }
+  .header-actions { gap: 8px }
+  .header-actions .primary-button.small { flex: 1; text-align: center }
+
+  /* Hero band: lighter padding, smaller logo, left-aligned text */
+  .hero-overlay { padding: 40px 5vw; gap: 22px }
+  .hero-logo { max-width: 280px }
+  .hero-journey { padding: 0; text-align: center }
+  .hero-journey .eyebrow { font-size: 18px }
+  .hero-pills { font-size: 13px; letter-spacing: .08em }
+  .hero-actions { justify-content: center }
+
+  /* Section spacing a touch tighter */
+  .section { padding: 40px 5vw }
+  .feature-strip { padding: 18px 5vw }
+  .feature-row { gap: 12px 18px }
+
+  /* Service circles sized for a 3-up phone grid */
+  .service-dot { width: 74px; height: 74px; font-size: 24px }
+  .service-name { font-size: 11px }
+
+  /* Contact band: stack CTA above channel chips, centered */
+  .contact-band { flex-direction: column; align-items: stretch; text-align: center }
+  .contact-band .primary-button.large { width: 100%; justify-content: center }
+  .contact-chips { justify-content: center }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+  .service-row { grid-template-columns: repeat(2, 1fr) }
+  .hero-journey h1 { font-size: 30px }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+  .service-circle:hover .service-dot { transform: none }
 }
